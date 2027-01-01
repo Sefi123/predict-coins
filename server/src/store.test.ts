@@ -39,11 +39,13 @@ test('latest run wins; the same hour is replaced, not duplicated', async () => {
   await assert.rejects(s.putRun('soon', {}));
 });
 
-test('analyze gate: once per 10 minutes, freed after a failure', async () => {
+test('analyze gate: once per 10 minutes, a failure allows a retry after 2 minutes, not at once', async () => {
   const store = new Store(fileKV(tmpFile()));
   assert.equal((await store.claimAnalyze(now)).ok, true);
-  assert.equal((await store.claimAnalyze(now + 60e3)).ok, false);
-  assert.equal((await store.claimAnalyze(now + 11 * 60e3)).ok, true);
-  await store.releaseAnalyze();
-  assert.equal((await store.claimAnalyze(now + 11 * 60e3 + 1)).ok, true);
+  assert.deepEqual(await store.claimAnalyze(now + 60e3), { ok: false, until: now + 10 * 60e3 });
+  assert.equal(await store.failAnalyze(now + 61e3), true);
+  assert.equal((await store.claimAnalyze(now + 62e3)).ok, false); // no instant retry after a failure
+  assert.equal((await store.claimAnalyze(now + 61e3 + 2 * 60e3)).ok, true);
+  assert.equal((await store.claimAnalyze(now + 61e3 + 2 * 60e3 + 1)).ok, false); // that retry holds the gate again
+  assert.equal(await store.failAnalyze(now + 30 * 60e3), false); // nothing to shorten once the claim has lapsed
 });

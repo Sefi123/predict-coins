@@ -20,7 +20,7 @@ import {
 import { createHash, timingSafeEqual } from 'node:crypto';
 import type { Request } from 'express';
 
-import { ANALYZE_GAP_MS, Store } from './store.js';
+import { Store } from './store.js';
 
 // The CDN answers repeat reads for 60 s, so the app polling every 30 s costs the database ~1 read a minute.
 const CACHED = 'public, max-age=0, s-maxage=60, stale-while-revalidate=300';
@@ -69,7 +69,7 @@ export class FeedController {
     if (!jobs || !token) throw new ServiceUnavailableException('On-demand analysis is not set up on this server');
     const gate = await this.store.claimAnalyze();
     if (!gate.ok) {
-      return { started: false, next_at: new Date(gate.at + ANALYZE_GAP_MS).toISOString(), run: await this.store.latestRun() };
+      return { started: false, next_at: new Date(gate.until).toISOString(), run: await this.store.latestRun() };
     }
     try {
       const r = await fetch(`${jobs}/run_calls`, {
@@ -79,7 +79,8 @@ export class FeedController {
       });
       if (!r.ok) throw new Error(`jobs answered ${r.status}`);
     } catch (e) {
-      await this.store.releaseAnalyze();
+      // After a timeout the job may still be running, so keep the full gap; other failures may retry in 2 min.
+      if ((e as Error).name !== 'TimeoutError') await this.store.failAnalyze();
       throw new BadGatewayException(`Analysis failed: ${(e as Error).message}`);
     }
     return { started: true, run: await this.store.latestRun() };

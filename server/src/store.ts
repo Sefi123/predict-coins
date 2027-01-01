@@ -18,11 +18,17 @@ export type News = {
 };
 type Run = { run_at: string; payload: object };
 type NewsDoc = { nextId: number; items: News[] };
-export type KV = { get<T>(key: string): Promise<T | null>; set(key: string, value: unknown): Promise<void> };
+export type KV = {
+  get<T>(key: string): Promise<T | null>;
+  set(key: string, value: unknown): Promise<void>;
+  /** Atomic: store `until` (a ms timestamp, also the expiry) only if the key is absent (NX) or present (XX). True if set. */
+  setUntil(key: string, until: number, now: number, mode: 'NX' | 'XX'): Promise<boolean>;
+};
 
 const KEEP_DAYS = 14;
 const KEEP_RUNS = 60; // 30 days of twice-daily runs
 export const ANALYZE_GAP_MS = 10 * 60e3; // on-demand analysis at most every 10 min (free-tier budgets)
+export const ANALYZE_RETRY_MS = 2 * 60e3; // wait after a failed analysis, so failures can't be used to skip the gate
 const CATEGORIES = new Set(['crypto', 'exchange', 'regulator', 'world']);
 const LEVELS = new Set(['alert', 'watch', 'info']);
 const strings = (x: unknown): x is string[] => Array.isArray(x) && x.length <= 50 && x.every((s) => typeof s === 'string' && s.length <= 40);
@@ -36,6 +42,12 @@ export function fileKV(file: string): KV {
       mkdirSync(dirname(file), { recursive: true });
       writeFileSync(file + '.tmp', JSON.stringify(data));
       renameSync(file + '.tmp', file); // atomic: a crash mid-write never leaves half a file
+    },
+    async setUntil(key, until, now, mode) {
+      const live = (read()[key] ?? 0) > now; // sync read-check-write: atomic within this single process
+      if (live === (mode === 'NX')) return false;
+      await this.set(key, until);
+      return true;
     },
   };
 }
@@ -53,6 +65,9 @@ export function upstashKV(url: string, token: string): KV {
     },
     async set(key, value) {
       await cmd('SET', key, JSON.stringify(value));
+    },
+    async setUntil(key, until, now, mode) {
+      return (await cmd('SET', key, String(until), mode, 'PX', String(Math.max(1, until - now)))) === 'OK';
     },
   };
 }
@@ -112,17 +127,18 @@ export class Store {
     await this.kv.set('latest', runs[0].payload); // its own key, so the app's frequent read stays small
   }
 
-  /** On-demand analysis gate: ok (and the time is recorded) if none started in the last ANALYZE_GAP_MS. */
-  async claimAnalyze(now = Date.now()): Promise<{ ok: boolean; at: number }> {
-    const at = (await this.kv.get<number>('analyze_at')) ?? 0;
-    if (now - at < ANALYZE_GAP_MS) return { ok: false, at };
-    await this.kv.set('analyze_at', now); // ponytail: get-then-set; two taps in the same instant both run, which is harmless
-    return { ok: true, at: now };
+  /** On-demand analysis gate, claimed atomically (Redis SET NX PX): ok if none started in the last ANALYZE_GAP_MS.
+   *  `until` is when the next analysis is allowed. */
+  async claimAnalyze(now = Date.now()): Promise<{ ok: boolean; until: number }> {
+    const until = now + ANALYZE_GAP_MS;
+    if (await this.kv.setUntil('analyze_until', until, now, 'NX')) return { ok: true, until };
+    return { ok: false, until: (await this.kv.get<number>('analyze_until')) ?? until };
   }
 
-  /** A failed analysis frees the gate, so the user can retry at once. */
-  releaseAnalyze() {
-    return this.kv.set('analyze_at', 0);
+  /** After a failed analysis, allow a retry in ANALYZE_RETRY_MS instead of the full gap. Only shortens a live claim
+   *  (XX), and that claim is ours: nobody can claim while it exists, and the run's 280 s timeout ends well inside it. */
+  failAnalyze(now = Date.now()) {
+    return this.kv.setUntil('analyze_until', now + ANALYZE_RETRY_MS, now, 'XX');
   }
 
   latestRun() {
