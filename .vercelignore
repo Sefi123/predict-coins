@@ -19,3 +19,4 @@ __pycache__/
 .vercel/
 jobs/
 app/.impeccable/
+node_modules/

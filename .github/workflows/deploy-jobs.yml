@@ -1,0 +1,33 @@
+# Deploys the scheduled jobs (Vercel project crypto-jobs) when their code or model changes on main.
+# The web app and API deploy through Vercel's own GitHub connection. This project can't: it copies the
+# Python modules and model in from the repo root first (jobs/deploy.sh).
+name: Deploy jobs
+
+on:
+  push:
+    branches: [main]
+    paths: [api.py, news.py, predict.py, predict12h.py, review.py, reports/tests/*.json, jobs/**]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy-jobs
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    # The token is a secret of this environment, whose deployment branches are limited to main in the repo
+    # settings. The `if` alone isn't enough, because a branch can edit its own copy of this file.
+    environment: production
+    runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: team_4dUl2zI4CiQAoNfXFCS6xmJo          # IDs, not secrets: useless without the token
+      VERCEL_PROJECT_ID: prj_NRbx7SksYP1cx6CkcVkWVG5Z8dJT
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci                                 # the Vercel CLI at the exact version in package-lock.json
+      - run: ./jobs/deploy.sh --token "${{ secrets.VERCEL_TOKEN }}"
