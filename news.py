@@ -30,6 +30,9 @@ SOURCES = [  # (name, category, parser, url). CoinDesk blocks bots (HTTP 429); G
     ("The Block", "crypto", "rss", "https://www.theblock.co/rss.xml"),
     ("Binance", "exchange", "binance", BINANCE),
     ("Bybit", "exchange", "bybit", "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=50"),
+    ("OKX", "exchange", "okx", "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings"),
+    ("OKX", "exchange", "okx", "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings"),
+    ("Upbit", "exchange", "upbit", "https://api-manager.upbit.com/api/v1/announcements?os=web&page=1&per_page=20&category=trade"),
     ("Federal Reserve", "regulator", "rss", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("SEC", "regulator", "rss", "https://www.sec.gov/news/pressreleases.rss"),
     ("BBC World", "world", "rss", "https://feeds.bbci.co.uk/news/world/rss.xml"),
@@ -37,6 +40,14 @@ SOURCES = [  # (name, category, parser, url). CoinDesk blocks bots (HTTP 429); G
 ]
 BINANCE_KEEP = {48: "listing", 161: "delisting", 157: "maintenance", 49: "news"}
 BYBIT_KEEP = {"new_crypto", "delistings", "maintenance_updates", "latest_bybit_news"}
+UPBIT = (  # Upbit (Korea's largest exchange) writes notices in Korean: phrase -> English headline, checked in this order
+    ("해제", "Upbit lifts the investment warning on {}"),           # "warning lifted", before the plain "warning" phrase
+    ("거래지원 종료", "Upbit will delist {}"),                        # "end of trading support"
+    ("신규 거래지원", "Upbit will list {}"),                          # "new trading support"
+    ("디지털 자산 추가", "Upbit will list {}"),                       # "digital asset added" to a market
+    ("유의 종목 지정", "Upbit puts {} on delisting watch (investment warning)"),  # designation or extension
+    ("유의 촉구", "Upbit issues a caution notice on {}"),
+)  # other notice types (market rules, maintenance) are skipped
 
 # ponytail: keyword rules on headlines only; upgrade to an LLM or CryptoPanic's coin tags when the false-flag rate matters
 ALERT = re.compile(r"\b(hack(s|ed|er|ers)?|exploit(s|ed)?|drain(s|ed)?|stolen|breach(ed)?|attack(s|ed|er)?|delist(s|ed|ing)?|"
@@ -125,6 +136,18 @@ def _parse(kind, body):
         return [(a["title"], f"https://www.binance.com/en/support/announcement/detail/{a['code']}",
                  datetime.fromtimestamp(a["releaseDate"] / 1000, timezone.utc))
                 for c in data["data"]["catalogs"] if c["catalogId"] in BINANCE_KEEP for a in c["articles"]]
+    if kind == "okx":
+        return [(a["title"], a["url"], datetime.fromtimestamp(int(a["pTime"]) / 1000, timezone.utc))
+                for page in data["data"] for a in page["details"]]
+    if kind == "upbit":
+        out = []
+        for n in data["data"]["notices"]:
+            tickers = re.findall(r"[^\s(]\(([A-Z0-9]{2,12})\)", n["title"])  # 팝캣(POPCAT); skips "(BTC, USDT 마켓)" and dates
+            en = next((t for k, t in UPBIT if k in n["title"]), None)
+            if tickers and en:
+                out.append((en.format(", ".join(tickers)), f"https://upbit.com/service_center/notice?id={n['id']}",
+                            datetime.fromisoformat(n.get("first_listed_at") or n["listed_at"])))
+        return out
     return [(a["title"], a["url"], datetime.fromtimestamp(a["publishTime"] / 1000, timezone.utc))
             for a in data["result"]["list"] if a["type"]["key"] in BYBIT_KEEP]
 
@@ -181,6 +204,18 @@ def selftest():
     assert parse("x", "rss", rss) == [("T", "https://x/1", datetime(2026, 12, 30, 10, tzinfo=timezone.utc))]
     evil = rss.replace(b"https://x/1", b"javascript:alert(1)")
     assert parse("x", "rss", evil) == []
+    up = lambda t: json.dumps({"data": {"notices": [{"id": 1, "title": t, "listed_at": "2026-12-31T13:27:48+09:00"}]}}).encode()
+    when = datetime(2026, 12, 31, 4, 27, 48, tzinfo=timezone.utc)
+    assert parse("x", "upbit", up("유에스디고(USDGO), 팝캣(POPCAT) 신규 거래지원 안내 (BTC, USDT 마켓)")) == [
+        ("Upbit will list USDGO, POPCAT", "https://upbit.com/service_center/notice?id=1", when)]
+    assert parse("x", "upbit", up("이니시아(INIT) 거래지원 종료 안내 (1/25 15:00)"))[0][0] == "Upbit will delist INIT"
+    assert parse("x", "upbit", up("사이버(CYBER) 거래 유의 종목 지정 해제 안내"))[0][0] == "Upbit lifts the investment warning on CYBER"
+    warn = parse("x", "upbit", up("비트텐서(TAO) 거래 유의 종목 지정 안내"))[0][0]
+    assert rate(warn, ["TAO"])[0] == "alert"  # a delisting warning suspends the call
+    assert rate("Upbit will list POPCAT", ["POPCAT"])[0] == "watch"
+    assert parse("x", "upbit", up("원화 마켓 거래 수수료 안내")) == []  # untranslated notice types are skipped
+    okx = b'{"data":[{"details":[{"title":"OKX to delist SOPH and LRC spot trading pairs","url":"https://www.okx.com/help/a","pTime":"1798700412345"}]}]}'
+    assert parse("x", "okx", okx)[0][:2] == ("OKX to delist SOPH and LRC spot trading pairs", "https://www.okx.com/help/a")
     print("selftest ok")
 
 
