@@ -7,7 +7,7 @@ Everything runs on free tiers: Vercel Hobby (non-commercial use only), Upstash R
 |---|---|---|
 | `server/` + `api/index.js` | NestJS backend: JSON API under `/api`. Data in Upstash Redis (cloud) or `server/data/kv.json` (local) | Vercel project `crypto-prediction`, region Mumbai (bom1) |
 | `app/` | Expo app (web, Android, iPhone), "Night Pharmacy Label" design (`app/PRODUCT.md`, brief in `app/.impeccable/`): top spot buy as a label with buy window, hold, sell-by and usual 2 h move; other buys; avoid list; Analyze now; news; method. Polls the API every 30 s | web build served by the same Vercel project; Android APK via EAS |
-| `news.py` | Live news (crypto publishers; Binance, Bybit, OKX and Upbit announcements; Fed, SEC, BBC). Tags coins, rates alert / watch / info, posts to the API | `jobs/` → Vercel project `crypto-jobs` (bom1), called by QStash every 2 minutes |
+| `news.py` | Live news (crypto publishers; Binance, Bybit and OKX announcements; Fed, SEC, BBC). Tags coins, rates alert / watch / info, posts to the API | `jobs/` → Vercel project `crypto-jobs` (bom1), called by QStash every 2 minutes |
 | `predict12h.py` | Twice-daily 12-hour calls (5 Up, 5 Down of 40 coins) with reasons, pump warnings and the spot trade plan (`plan`, `range2h`); posts each run to the API | `jobs/`, called by QStash at 00:10 and 12:10 UTC (05:10 / 17:10 PKT) |
 | `review.py`, `predict.py` | Research: formula tests (incl. popular traders' rules), pump-spike study, trading-time study, spot timing (`python3 review.py timing-plan`, ~10 min, writes `reports/tests/timing.json`), model build (`python3 review.py build 0 12`), old 7-day rule | by hand, on the Mac |
 
