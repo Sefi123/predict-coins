@@ -1,0 +1,247 @@
+{
+ "time": "2026-12-30T12:00:00+00:00",
+ "horizon_h": 12,
+ "model_built": "2026-12-30T12:45:45.583174+00:00",
+ "calls": {
+  "FFUSDT": {
+   "call": "UP",
+   "score": 0.9518168058915246,
+   "rank": 1,
+   "close": 0.02431
+  },
+  "TAOUSDT": {
+   "call": "UP",
+   "score": 0.6796668242502059,
+   "rank": 2,
+   "close": 153.9
+  },
+  "ONDOUSDT": {
+   "call": "UP",
+   "score": 0.5691730609945623,
+   "rank": 3,
+   "close": 0.1472
+  },
+  "XLMUSDT": {
+   "call": "UP",
+   "score": 0.5458987589971288,
+   "rank": 4,
+   "close": 0.1096
+  },
+  "FETUSDT": {
+   "call": "UP",
+   "score": 0.4311244995218259,
+   "rank": 5,
+   "close": 0.0751
+  },
+  "HBARUSDT": {
+   "call": "NO CALL",
+   "score": 0.4143439230241063,
+   "rank": 6,
+   "close": 0.04495
+  },
+  "XRPUSDT": {
+   "call": "NO CALL",
+   "score": 0.40471462928539687,
+   "rank": 7,
+   "close": 0.7562
+  },
+  "GRAMUSDT": {
+   "call": "NO CALL",
+   "score": 0.3754285863036183,
+   "rank": 8,
+   "close": 0.693
+  },
+  "TRXUSDT": {
+   "call": "NO CALL",
+   "score": 0.36694178253490334,
+   "rank": 9,
+   "close": 0.286
+  },
+  "LTCUSDT": {
+   "call": "NO CALL",
+   "score": 0.3633675574344879,
+   "rank": 10,
+   "close": 39.95
+  },
+  "HYPEUSDT": {
+   "call": "NO CALL",
+   "score": 0.3484357184230607,
+   "rank": 11,
+   "close": 65.02
+  },
+  "ARBUSDT": {
+   "call": "NO CALL",
+   "score": 0.3379638295410641,
+   "rank": 12,
+   "close": 0.0972
+  },
+  "AVAXUSDT": {
+   "call": "NO CALL",
+   "score": 0.3239664574995392,
+   "rank": 13,
+   "close": 5.611
+  },
+  "TRUMPUSDT": {
+   "call": "NO CALL",
+   "score": 0.30919936728646763,
+   "rank": 14,
+   "close": 0.762
+  },
+  "DOGEUSDT": {
+   "call": "NO CALL",
+   "score": 0.2684857074809455,
+   "rank": 15,
+   "close": 0.04684
+  },
+  "ZROUSDT": {
+   "call": "NO CALL",
+   "score": 0.24075862836552425,
+   "rank": 16,
+   "close": 0.542
+  },
+  "BNBUSDT": {
+   "call": "NO CALL",
+   "score": 0.22506621070291075,
+   "rank": 17,
+   "close": 461.3
+  },
+  "BCHUSDT": {
+   "call": "NO CALL",
+   "score": 0.22187595406881347,
+   "rank": 18,
+   "close": 184.0
+  },
+  "LINKUSDT": {
+   "call": "NO CALL",
+   "score": 0.1903992855985293,
+   "rank": 19,
+   "close": 7.564
+  },
+  "EDENUSDT": {
+   "call": "NO CALL",
+   "score": 0.17367726316988877,
+   "rank": 20,
+   "close": 0.04969
+  },
+  "ADAUSDT": {
+   "call": "NO CALL",
+   "score": 0.16124005353903173,
+   "rank": 21,
+   "close": 0.1248
+  },
+  "BTCUSDT": {
+   "call": "NO CALL",
+   "score": 0.15273735679960576,
+   "rank": 22,
+   "close": 48673.83
+  },
+  "SUIUSDT": {
+   "call": "NO CALL",
+   "score": 0.14844067961702706,
+   "rank": 23,
+   "close": 0.5599
+  },
+  "AAVEUSDT": {
+   "call": "NO CALL",
+   "score": 0.13730908890667276,
+   "rank": 24,
+   "close": 92.99
+  },
+  "PEPEUSDT": {
+   "call": "NO CALL",
+   "score": 0.05213766377823017,
+   "rank": 25,
+   "close": 3.84e-06
+  },
+  "SOLUSDT": {
+   "call": "NO CALL",
+   "score": 0.049818091197845596,
+   "rank": 26,
+   "close": 60.38
+  },
+  "ETHUSDT": {
+   "call": "NO CALL",
+   "score": 0.005004369599312407,
+   "rank": 27,
+   "close": 1579.36
+  },
+  "INJUSDT": {
+   "call": "NO CALL",
+   "score": 0.003854581556643286,
+   "rank": 28,
+   "close": 5.088
+  },
+  "WLFIUSDT": {
+   "call": "NO CALL",
+   "score": -0.045784034849452926,
+   "rank": 29,
+   "close": 0.0063
+  },
+  "UNIUSDT": {
+   "call": "NO CALL",
+   "score": -0.13449140503720142,
+   "rank": 30,
+   "close": 4.66
+  },
+  "MMTUSDT": {
+   "call": "NO CALL",
+   "score": -0.28028052990253455,
+   "rank": 31,
+   "close": 0.1507
+  },
+  "ENAUSDT": {
+   "call": "NO CALL",
+   "score": -0.30438702144213653,
+   "rank": 32,
+   "close": 0.1253
+  },
+  "WLDUSDT": {
+   "call": "NO CALL",
+   "score": -0.34313960748509387,
+   "rank": 33,
+   "close": 0.2507
+  },
+  "XPLUSDT": {
+   "call": "NO CALL",
+   "score": -0.37911035748564204,
+   "rank": 34,
+   "close": 0.02542
+  },
+  "NEARUSDT": {
+   "call": "NO CALL",
+   "score": -0.4901218661877883,
+   "rank": 35,
+   "close": 2.438
+  },
+  "ALGOUSDT": {
+   "call": "DOWN",
+   "score": -0.6170162132991759,
+   "rank": 36,
+   "close": 0.119
+  },
+  "PUMPUSDT": {
+   "call": "DOWN",
+   "score": -0.7585921608195662,
+   "rank": 37,
+   "close": 0.003553
+  },
+  "ZECUSDT": {
+   "call": "DOWN",
+   "score": -1.268457562828157,
+   "rank": 38,
+   "close": 946.1
+  },
+  "STRKUSDT": {
+   "call": "DOWN",
+   "score": -1.3495710944102575,
+   "rank": 39,
+   "close": 0.06696
+  },
+  "HOMEUSDT": {
+   "call": "DOWN",
+   "score": -1.683212589774457,
+   "rank": 40,
+   "close": 0.01399
+  }
+ }
+}

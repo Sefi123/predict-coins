@@ -1,0 +1,10 @@
+.vercel
+.env*
+# copied in by deploy.sh from the project root
+/api.py
+/news.py
+/predict.py
+/predict12h.py
+/review.py
+/reports/
+/data/
