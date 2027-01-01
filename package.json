@@ -2,5 +2,8 @@
   "name": "crypto-prediction",
   "private": true,
   "type": "module",
-  "description": "Vercel project root: web app (app/dist), API function (api/index.js -> server/), job functions (api/jobs/*.py)"
+  "description": "Vercel project root: web app (app/dist), API function (api/index.js -> server/), job functions (api/jobs/*.py)",
+  "devDependencies": {
+    "vercel": "69.12.0"
+  }
 }

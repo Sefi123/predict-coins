@@ -19,13 +19,25 @@ The token is also stored in both Vercel projects (`API_TOKEN`) and in the QStash
 
 ## Deploy
 
+Code lives at https://github.com/Sefi123/predict-coins. Work on a `feature/*` branch, open a pull request, merge into `main`:
+
+- **Web app + API** (`crypto-prediction`): Vercel's GitHub connection deploys every merge to `main`; each pull request gets a
+  preview link. Previews read the live data but can't write or analyze (`API_TOKEN` and `JOBS_URL` are production-only).
+- **Jobs** (`crypto-jobs`): `.github/workflows/deploy-jobs.yml` runs `jobs/deploy.sh` when `news.py`, `predict*.py`, `review.py`,
+  `api.py`, `reports/tests/*.json` or `jobs/` change on `main`. It runs only from `main`, in the GitHub environment
+  `production` (deployment branches limited to `main`), which holds the secret `VERCEL_TOKEN`. Run it by hand from the Actions
+  tab (workflow_dispatch) after rebuilding the model or the spot timing table.
+- **Android**: `cd app && EAS_NO_VCS=1 npx eas-cli build -p android --profile preview` after app changes.
+
+Manual deploy from a checkout (same result):
+
 ```bash
+npm ci                                         # once: the Vercel CLI, pinned in package-lock.json
 npx vercel deploy --prod --yes                 # backend + web app (remote build: server tsc + expo web export)
 ./jobs/deploy.sh                               # jobs: copies the Python modules and model into jobs/, then deploys
 ```
 
-Redeploy `jobs/` after changing `news.py`, `predict*.py`, `review.py`, rebuilding the model (`reports/tests/model12h.json`) or the
-spot timing table (`reports/tests/timing.json`).
+Pushing from the Mac uses a deploy key for this repo only (`~/.ssh/sefi123_github`, set in the repo's local `core.sshCommand`).
 The main project ignores `jobs/`. Vercel no longer turns loose `api/*.py` files into functions in new projects, so the
 Python jobs are their own project with a WSGI entrypoint (`jobs/app.py`).
 
