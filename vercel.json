@@ -1,0 +1,26 @@
+{
+ "$schema": "https://openapi.vercel.sh/vercel.json",
+ "framework": null,
+ "regions": [
+  "bom1"
+ ],
+ "installCommand": "cd server && npm ci && cd ../app && npm ci",
+ "buildCommand": "cd server && npm run build && cd ../app && EXPO_PUBLIC_API_URL= npx expo export -p web",
+ "outputDirectory": "app/dist",
+ "functions": {
+  "api/index.js": {
+   "maxDuration": 300,
+   "includeFiles": "server/dist/**"
+  }
+ },
+ "rewrites": [
+  {
+   "source": "/api/:path*",
+   "destination": "/api"
+  },
+  {
+   "source": "/((?!api/)[^.]*)",
+   "destination": "/index.html"
+  }
+ ]
+}

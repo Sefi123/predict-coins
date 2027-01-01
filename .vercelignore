@@ -1,0 +1,21 @@
+# Sent to Vercel: code only. Never secrets, caches, research, or local builds.
+.env
+*.env
+data/
+predictions/
+research_notes/
+reports/*.md
+server/data/
+server/dist/
+server/node_modules/
+app/node_modules/
+app/dist/
+app/.expo/
+deploy/
+__pycache__/
+*.pyc
+.DS_Store
+.env.*
+.vercel/
+jobs/
+app/.impeccable/

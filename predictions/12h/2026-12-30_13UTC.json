@@ -1,0 +1,1176 @@
+{
+ "time": "2026-12-30T13:00:00+00:00",
+ "until": "2026-12-31T01:00:00+00:00",
+ "horizon_h": 12,
+ "model_built": "2026-12-30T12:45:45.583174+00:00",
+ "run_hour": 13,
+ "off_schedule": true,
+ "basket": 40,
+ "formulas": 29,
+ "stats": {
+  "down_fell": {
+   "rate": 0.5457789979409746,
+   "lo": 0.5286204529855868,
+   "hi": 0.5633493479752917
+  },
+  "down_base": 0.5299641220194669,
+  "down_lag": {
+   "rate": 0.5455044612216884,
+   "lo": 0.5338366506520247,
+   "hi": 0.5566231983527797
+  },
+  "up_beat": {
+   "rate": 0.5121482498284146,
+   "lo": 0.5002059025394646,
+   "hi": 0.5245024021962937
+  },
+  "up_rose": {
+   "rate": 0.4731640356897735,
+   "lo": 0.4543582704186685,
+   "hi": 0.49334248455730956
+  },
+  "up_base": 0.4700358779805332,
+  "spread_bp": -13.235312332544552,
+  "top_excess_bp": -8.153809337162942,
+  "this_run": null
+ },
+ "events": {
+  "us_data": "13:30 UTC (18:30 PKT)",
+  "fed": "19:00 UTC (00:00 PKT)"
+ },
+ "sources": {
+  "R": {
+   "label": "Wu & Pinsky 2026, 12-hour reversal",
+   "url": "https://www.mdpi.com/1911-8074/19/9/692"
+  },
+  "B": {
+   "label": "Bianchi & Babiak 2021, short-term reversal",
+   "url": "https://ideas.repec.org/a/eee/finana/v78y2021ics1057521921002349.html"
+  },
+  "T": {
+   "label": "this project's test: chosen on 2023\u201324; lines marked * did not hold up on their own in 2025\u201326 (`reports/tests/Formula tests.md`)"
+  }
+ },
+ "calls": {
+  "FFUSDT": {
+   "call": "UP",
+   "score": 0.9666426699303552,
+   "rank": 1,
+   "close": 0.0242,
+   "d1": -0.17574931880109002,
+   "range": [
+    -0.05603822762814936,
+    0.03308641975308646
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Price 21.2% below its 72-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 37.2% below its 10-day average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 27.2% below its 5-day average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "TAOUSDT": {
+   "call": "UP",
+   "score": 0.6605771226556282,
+   "rank": 2,
+   "close": 154.7,
+   "d1": -0.12102272727272734,
+   "range": [
+    -0.03764544832306638,
+    0.03387438249823571
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Down 14.6% over the last 12 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 7.5% below its 12-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 9.8% below its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ONDOUSDT": {
+   "call": "UP",
+   "score": 0.578409109736829,
+   "rank": 3,
+   "close": 0.1468,
+   "d1": -0.012113055181695809,
+   "range": [
+    -0.041543026706231334,
+    0.032266391326793986
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Directional movement(14) on day bars -0.301 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Return skew -1.02 (no big upside spikes) \u2014 spiky coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +35.2 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "XLMUSDT": {
+   "call": "UP",
+   "score": 0.5016797437458849,
+   "rank": 4,
+   "close": 0.1098,
+   "d1": 0.002739726027397138,
+   "range": [
+    -0.030674846625766805,
+    0.024638912489379772
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Price -1.5 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -145 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Directional movement(14) on day bars -0.0957 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "LTCUSDT": {
+   "call": "UP",
+   "score": 0.43846914338216375,
+   "rank": 5,
+   "close": 39.89,
+   "d1": -0.0034973769672745902,
+   "range": [
+    -0.0293716881150643,
+    0.02552396762813869
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +45.4 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 2.2% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Biggest single-hour move in the last 20 hours: +0.9% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "FETUSDT": {
+   "call": "NO CALL",
+   "score": 0.4372166717849322,
+   "rank": 6,
+   "close": 0.0752,
+   "d1": 0.014844804318488558,
+   "range": [
+    -0.045512010113780144,
+    0.03529411764705892
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +26.2 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price -1.5 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -140 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "HBARUSDT": {
+   "call": "NO CALL",
+   "score": 0.4038549813324721,
+   "rank": 7,
+   "close": 0.0451,
+   "d1": -0.006826690156353177,
+   "range": [
+    -0.03460531238309006,
+    0.02479144636352948
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -115 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Price -1.1 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 1.8% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "XRPUSDT": {
+   "call": "NO CALL",
+   "score": 0.40099426378114617,
+   "rank": 8,
+   "close": 0.7554,
+   "d1": 0.001723909295849424,
+   "range": [
+    -0.02872434116929745,
+    0.022578295702840423
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volatility 0.3% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 2.0% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -89.1 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "GRAMUSDT": {
+   "call": "NO CALL",
+   "score": 0.4006542642009989,
+   "rank": 9,
+   "close": 0.693,
+   "d1": -0.012820512820512886,
+   "range": [
+    -0.0344827586206895,
+    0.027225130890052407
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -178 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Price -1.8 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "RSI(14) on day bars +35.3 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "EDENUSDT": {
+   "call": "NO CALL",
+   "score": 0.3660834259312376,
+   "rank": 10,
+   "close": 0.04958,
+   "d1": -0.08337955259752261,
+   "range": [
+    -0.055776306107432005,
+    0.06222654350996604
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "MACD histogram/price on day bars -0.0704 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Down 6.2% over the last 12 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 4.6% below its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "HYPEUSDT": {
+   "call": "NO CALL",
+   "score": 0.3441220874545415,
+   "rank": 11,
+   "close": 65.27,
+   "d1": -0.03160237388724052,
+   "range": [
+    -0.03556140928547913,
+    0.03219281982133837
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Return skew -1.32 (no big upside spikes) \u2014 spiky coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price 3.6% below its 72-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 2.4% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ARBUSDT": {
+   "call": "NO CALL",
+   "score": 0.3375446846328648,
+   "rank": 12,
+   "close": 0.0975,
+   "d1": 0.0030864197530864335,
+   "range": [
+    -0.04318181818181821,
+    0.03810082063305975
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Return skew -0.39 (no big upside spikes) \u2014 spiky coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price -1.1 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -107 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "TRXUSDT": {
+   "call": "NO CALL",
+   "score": 0.31687313720313864,
+   "rank": 13,
+   "close": 0.2865,
+   "d1": 0.0013981125480599932,
+   "range": [
+    -0.008755472170106193,
+    0.008518405841192678
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volatility 0.1% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Biggest single-hour move in the last 20 hours: +0.3% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 0.6% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "AVAXUSDT": {
+   "call": "NO CALL",
+   "score": 0.3076938454410346,
+   "rank": 14,
+   "close": 5.621,
+   "d1": 0.004288011434697259,
+   "range": [
+    -0.03196554069372026,
+    0.027787366240938915
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -112 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Price -0.9 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Volatility 0.4% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "DOGEUSDT": {
+   "call": "NO CALL",
+   "score": 0.28935296552979173,
+   "rank": 15,
+   "close": 0.04682,
+   "d1": 0.008399741546414097,
+   "range": [
+    -0.029978118161925527,
+    0.023156899810963916
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +50.4 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 3.0% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Volatility 0.5% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "TRUMPUSDT": {
+   "call": "NO CALL",
+   "score": 0.2632889326730677,
+   "rank": 16,
+   "close": 0.765,
+   "d1": 0.002621231979030192,
+   "range": [
+    -0.04325554923164476,
+    0.035955056179775235
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volume 0.4\u00d7 its 20-day average \u2014 volume surges have tended to fade [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Directional movement(14) on day bars -0.04 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 2.0% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ZROUSDT": {
+   "call": "NO CALL",
+   "score": 0.23852836846253395,
+   "rank": 17,
+   "close": 0.544,
+   "d1": 0.05222437137330749,
+   "range": [
+    -0.0628742514970061,
+    0.05449770190413661
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -217 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +35.5 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Price -1.8 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "LINKUSDT": {
+   "call": "NO CALL",
+   "score": 0.21439160419217934,
+   "rank": 18,
+   "close": 7.527,
+   "d1": -0.003046357615894002,
+   "range": [
+    -0.030173727522097016,
+    0.025423728813559254
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Bollinger band width 3.5% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Volatility 0.6% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Volatility 3.0% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "BNBUSDT": {
+   "call": "NO CALL",
+   "score": 0.21310996916349625,
+   "rank": 19,
+   "close": 460.8,
+   "d1": 0.001956947162426781,
+   "range": [
+    -0.022715220081315213,
+    0.017956284000167688
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volatility 0.3% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 1.7% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Biggest single-hour move in the last 20 hours: +1.0% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "BCHUSDT": {
+   "call": "NO CALL",
+   "score": 0.20001650011089905,
+   "rank": 20,
+   "close": 184.3,
+   "d1": 0.02048726467331119,
+   "range": [
+    -0.03139968068121346,
+    0.029496402877697836
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Directional movement(14) on day bars -0.0628 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Money Flow Index(14) on day bars +49.9 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Return skew -0.06 (no big upside spikes) \u2014 spiky coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ADAUSDT": {
+   "call": "NO CALL",
+   "score": 0.15362191224540545,
+   "rank": 21,
+   "close": 0.125,
+   "d1": 0.013787510137875048,
+   "range": [
+    -0.03164855928200294,
+    0.02687747035573107
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volatility 0.5% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 3.7% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 12.0% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "BTCUSDT": {
+   "call": "NO CALL",
+   "score": 0.1521890919642433,
+   "rank": 22,
+   "close": 48681.55,
+   "d1": 0.006405396873503166,
+   "range": [
+    -0.024368198685192133,
+    0.01867249304491514
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volatility 0.4% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 2.8% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Deep trading (small price moves per dollar traded) \u2014 liquid coins have tended to hold up better [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "SUIUSDT": {
+   "call": "NO CALL",
+   "score": 0.14263370043964438,
+   "rank": 23,
+   "close": 0.5618,
+   "d1": 0.013530579108785856,
+   "range": [
+    -0.03584018801410105,
+    0.029105020616056354
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "CCI(20) on day bars -68 \u2014 low readings have tended to bounce over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 3.9% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 13.9% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "SOLUSDT": {
+   "call": "NO CALL",
+   "score": 0.07867551261258952,
+   "rank": 24,
+   "close": 60.33,
+   "d1": 0.012418190971639431,
+   "range": [
+    -0.029654255319149003,
+    0.024836977368623003
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volume 0.6\u00d7 its 20-day average \u2014 volume surges have tended to fade [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Deep trading (small price moves per dollar traded) \u2014 liquid coins have tended to hold up better [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Bollinger band width 3.7% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "AAVEUSDT": {
+   "call": "NO CALL",
+   "score": 0.07657595163266477,
+   "rank": 25,
+   "close": 93.49,
+   "d1": -0.013922582006117623,
+   "range": [
+    -0.038265040141799656,
+    0.03402913676886277
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Bollinger band width 13.5% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Volatility 3.3% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Down 1.4% over the last day \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "PEPEUSDT": {
+   "call": "NO CALL",
+   "score": 0.025995419786568986,
+   "rank": 26,
+   "close": 3.86e-06,
+   "d1": 0.021164021164021385,
+   "range": [
+    -0.040000000000000036,
+    0.0417633410672853
+   ],
+   "reasons": [
+    {
+     "up": true,
+     "text": "Volume 0.5\u00d7 its 20-day average \u2014 volume surges have tended to fade [T]",
+     "tested_alone": false
+    },
+    {
+     "up": true,
+     "text": "Volatility 0.4% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": true,
+     "text": "Biggest single-hour move in the last 20 hours: +1.1% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ETHUSDT": {
+   "call": "NO CALL",
+   "score": -0.002077135649254577,
+   "rank": 27,
+   "close": 1578.29,
+   "d1": 0.018199060693641744,
+   "range": [
+    -0.029359636587176663,
+    0.024756800459014627
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Price +1.1 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "CCI(20) on day bars +73.1 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": false,
+     "text": "Return skew +0.90 (big upside spikes) \u2014 spiky coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "INJUSDT": {
+   "call": "NO CALL",
+   "score": -0.02297390866465346,
+   "rank": 28,
+   "close": 5.114,
+   "d1": 0.023004600920184082,
+   "range": [
+    -0.045839619357085026,
+    0.04519358162814657
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Price +0.9 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "CCI(20) on day bars +46.7 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": false,
+     "text": "Volume 1.2\u00d7 its 20-day average \u2014 volume surges have tended to fade [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "UNIUSDT": {
+   "call": "NO CALL",
+   "score": -0.14359183543468498,
+   "rank": 29,
+   "close": 4.665,
+   "d1": 0.00021440823327623093,
+   "range": [
+    -0.041310740792606104,
+    0.037642841138247896
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Price +1.4 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "CCI(20) on day bars +92.7 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": false,
+     "text": "RSI(14) on day bars +55.5 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "WLFIUSDT": {
+   "call": "NO CALL",
+   "score": -0.2080350126327834,
+   "rank": 30,
+   "close": 0.0064,
+   "d1": 0.032258064516129226,
+   "range": [
+    -0.048923679060665415,
+    0.02739726027397249
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "MACD histogram/price on day bars +0.178 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Thin trading (large price moves per dollar traded) \u2014 illiquid coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Thin trading (large price moves per dollar traded) \u2014 illiquid coins have tended to lag [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "MMTUSDT": {
+   "call": "NO CALL",
+   "score": -0.24994751243327998,
+   "rank": 31,
+   "close": 0.1502,
+   "d1": 0.01008742434431742,
+   "range": [
+    -0.0701232469188271,
+    0.05747126436781613
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Volatility 13.8% \u2014 jumpier coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Directional movement(14) on day bars +0.332 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Biggest single-day move in the last 20 days: +46.7% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ENAUSDT": {
+   "call": "NO CALL",
+   "score": -0.26149768300745535,
+   "rank": 32,
+   "close": 0.1253,
+   "d1": 0.02285714285714291,
+   "range": [
+    -0.050980392156862675,
+    0.04933255948926285
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Up 6.8% over the last 12 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 3.2% above its 12-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 4.2% above its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "XPLUSDT": {
+   "call": "NO CALL",
+   "score": -0.3104734687700629,
+   "rank": 33,
+   "close": 0.02532,
+   "d1": 0.058528428093645335,
+   "range": [
+    -0.04577908441831169,
+    0.03782537960954446
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Up 4.0% over the last 4 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 4.5% above its 12-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 5.8% above its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "WLDUSDT": {
+   "call": "NO CALL",
+   "score": -0.3770074358128449,
+   "rank": 34,
+   "close": 0.2535,
+   "d1": 0.047087980173482036,
+   "range": [
+    -0.045010467550593236,
+    0.04497242257106482
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Biggest single-hour move in the last 20 hours: +3.9% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Money Flow Index(14) on day bars +75 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Up 5.7% over the last 12 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "NEARUSDT": {
+   "call": "NO CALL",
+   "score": -0.5043172976207844,
+   "rank": 35,
+   "close": 2.457,
+   "d1": 0.09687499999999982,
+   "range": [
+    -0.05057208237986277,
+    0.04793028322440085
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Price 10.6% above its 72-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 6.6% above its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 4.7% above its 12-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ALGOUSDT": {
+   "call": "DOWN",
+   "score": -0.5458351823570856,
+   "rank": 36,
+   "close": 0.1176,
+   "d1": 0.08989805375347548,
+   "range": [
+    -0.04088050314465408,
+    0.04325032765399728
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Price +2.3 standard deviations from its 20-day average [R]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "CCI(20) on day bars +165 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": false,
+     "text": "RSI(14) on day bars +63.2 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    }
+   ]
+  },
+  "PUMPUSDT": {
+   "call": "DOWN",
+   "score": -0.738885825379058,
+   "rank": 37,
+   "close": 0.003545,
+   "d1": 0.03172293364377188,
+   "range": [
+    -0.051131928181108566,
+    0.053050397877983935
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Money Flow Index(14) on day bars +90.2 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "RSI(14) on day bars +69 \u2014 high readings have tended to fall back over 12h [T]",
+     "tested_alone": false
+    },
+    {
+     "up": false,
+     "text": "Up 36.6% over the last 7 days \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "ZECUSDT": {
+   "call": "DOWN",
+   "score": -1.2981429086352092,
+   "rank": 38,
+   "close": 954.9,
+   "d1": 0.16281052118850448,
+   "range": [
+    -0.056382284279123285,
+    0.05349874957093115
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Biggest single-hour move in the last 20 hours: +6.9% \u2014 lottery-like spikes have tended to be followed by lagging [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Up 16.3% over the last day \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 14.9% above its 72-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "STRKUSDT": {
+   "call": "DOWN",
+   "score": -1.4362778313087985,
+   "rank": 39,
+   "close": 0.06824,
+   "d1": 0.26230114687384387,
+   "range": [
+    -0.06649683766690084,
+    0.08154296875
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Up 26.2% over the last day \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Up 13.9% over the last 12 hours \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 10.9% above its 24-hour average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    }
+   ]
+  },
+  "HOMEUSDT": {
+   "call": "DOWN",
+   "score": -1.6300964119158603,
+   "rank": 40,
+   "close": 0.01389,
+   "d1": -0.015591778880226781,
+   "range": [
+    -0.041015625,
+    0.046666666666666634
+   ],
+   "reasons": [
+    {
+     "up": false,
+     "text": "Thin trading (large price moves per dollar traded) \u2014 illiquid coins have tended to lag [T]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Price 50.4% above its 10-day average \u2014 stretched prices have tended to snap back [R][B]",
+     "tested_alone": true
+    },
+    {
+     "up": false,
+     "text": "Up 85.9% over the last 7 days \u2014 recent moves have tended to reverse [R][B]",
+     "tested_alone": true
+    }
+   ]
+  }
+ }
+}

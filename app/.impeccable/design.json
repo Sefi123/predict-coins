@@ -1,0 +1,553 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2027-01-01T10:57:17+00:00",
+  "title": "Design System: Crypto Prediction",
+  "extensions": {
+    "colorMeta": {
+      "bottle": {
+        "role": "neutral",
+        "displayName": "Amber Bottle",
+        "canonical": "#17110A",
+        "tonalRamp": [
+          "#100A04",
+          "#2A241C",
+          "#484138",
+          "#676057",
+          "#898178",
+          "#ACA39A",
+          "#D0C8BE",
+          "#F6EDE3"
+        ]
+      },
+      "bottle-2": {
+        "role": "neutral",
+        "displayName": "Bottle Tonal",
+        "canonical": "#221A0F",
+        "tonalRamp": [
+          "#110A02",
+          "#2C2418",
+          "#494034",
+          "#696053",
+          "#8B8173",
+          "#AEA395",
+          "#D2C7B9",
+          "#F8EDDE"
+        ]
+      },
+      "bottle-3": {
+        "role": "neutral",
+        "displayName": "Bottle Deep",
+        "canonical": "#2E2314",
+        "tonalRamp": [
+          "#130900",
+          "#2E2314",
+          "#4C4030",
+          "#6C5F4E",
+          "#8D806F",
+          "#B1A390",
+          "#D5C7B4",
+          "#FBECD9"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Bottle Rule",
+        "canonical": "#3A2E1D",
+        "tonalRamp": [
+          "#130900",
+          "#2E2312",
+          "#4C402E",
+          "#6C5F4C",
+          "#8E806D",
+          "#B1A38F",
+          "#D6C7B2",
+          "#FCECD7"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Ivory Text",
+        "canonical": "#EFE6D2",
+        "tonalRamp": [
+          "#100A01",
+          "#2B2415",
+          "#494131",
+          "#68604F",
+          "#8A826F",
+          "#ADA491",
+          "#D1C8B5",
+          "#F7EEDA"
+        ]
+      },
+      "text-sub": {
+        "role": "neutral",
+        "displayName": "Aged Text",
+        "canonical": "#B3A386",
+        "tonalRamp": [
+          "#140800",
+          "#302308",
+          "#4E4026",
+          "#6E5F44",
+          "#908064",
+          "#B3A386",
+          "#D8C7A9",
+          "#FDECCE"
+        ]
+      },
+      "text-faint": {
+        "role": "neutral",
+        "displayName": "Faint Text",
+        "canonical": "#908168",
+        "tonalRamp": [
+          "#140900",
+          "#2F230C",
+          "#4D4029",
+          "#6D5F47",
+          "#8F8067",
+          "#B2A389",
+          "#D7C7AC",
+          "#FDECD1"
+        ]
+      },
+      "label-stock": {
+        "role": "neutral",
+        "displayName": "Label Stock",
+        "canonical": "#D8CEB7",
+        "tonalRamp": [
+          "#110A00",
+          "#2C2412",
+          "#49412E",
+          "#69604C",
+          "#8B816C",
+          "#AEA48E",
+          "#D2C8B1",
+          "#F8EED6"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Label Ink",
+        "canonical": "#1C170F",
+        "tonalRamp": [
+          "#0F0A04",
+          "#2A241C",
+          "#474138",
+          "#666057",
+          "#888177",
+          "#ABA499",
+          "#CFC8BD",
+          "#F5EDE2"
+        ]
+      },
+      "ink-sub": {
+        "role": "neutral",
+        "displayName": "Label Ink Soft",
+        "canonical": "#5A503E",
+        "tonalRamp": [
+          "#120A00",
+          "#2D2413",
+          "#4A412F",
+          "#6A604D",
+          "#8C816E",
+          "#AFA490",
+          "#D3C8B3",
+          "#F9EDD8"
+        ]
+      },
+      "label-rule": {
+        "role": "neutral",
+        "displayName": "Label Rule",
+        "canonical": "#B0A58C",
+        "tonalRamp": [
+          "#120A00",
+          "#2D240E",
+          "#4A412B",
+          "#6A6049",
+          "#8C8169",
+          "#AFA48B",
+          "#D4C8AE",
+          "#F9EED3"
+        ]
+      },
+      "amber": {
+        "role": "primary",
+        "displayName": "Dispense Amber",
+        "canonical": "#E0912F",
+        "tonalRamp": [
+          "#270000",
+          "#480F00",
+          "#6A3000",
+          "#8D5100",
+          "#B27224",
+          "#D7954B",
+          "#FEB970",
+          "#FFDF95"
+        ]
+      },
+      "amber-pressed": {
+        "role": "primary",
+        "displayName": "Dispense Amber Pressed",
+        "canonical": "#C97E22",
+        "tonalRamp": [
+          "#280000",
+          "#490E00",
+          "#6B2F00",
+          "#8E5000",
+          "#B37225",
+          "#D8954D",
+          "#FFB971",
+          "#FFDE96"
+        ]
+      },
+      "on-amber": {
+        "role": "primary",
+        "displayName": "On Amber",
+        "canonical": "#1A1107",
+        "tonalRamp": [
+          "#120902",
+          "#2D2318",
+          "#4B4034",
+          "#6A5F53",
+          "#8C8073",
+          "#AFA395",
+          "#D4C7B9",
+          "#FAECDE"
+        ]
+      },
+      "amber-tonal": {
+        "role": "primary",
+        "displayName": "Amber Tonal",
+        "canonical": "#3A2A12",
+        "tonalRamp": [
+          "#150800",
+          "#312209",
+          "#503F27",
+          "#705E45",
+          "#927F65",
+          "#B5A287",
+          "#DAC6AA",
+          "#FFEBCE"
+        ]
+      },
+      "rx-red": {
+        "role": "secondary",
+        "displayName": "Rx Red",
+        "canonical": "#E0674F",
+        "tonalRamp": [
+          "#2D0000",
+          "#510000",
+          "#742111",
+          "#994332",
+          "#BF6552",
+          "#E68874",
+          "#FFAC97",
+          "#FFD1BB"
+        ]
+      },
+      "rx-red-ink": {
+        "role": "secondary",
+        "displayName": "Rx Red Ink",
+        "canonical": "#9E2E1C",
+        "tonalRamp": [
+          "#2D0000",
+          "#510000",
+          "#752013",
+          "#994333",
+          "#BF6453",
+          "#E68775",
+          "#FFAB98",
+          "#FFD0BC"
+        ]
+      },
+      "rx-red-band": {
+        "role": "secondary",
+        "displayName": "Rx Red Band",
+        "canonical": "#A8321F",
+        "tonalRamp": [
+          "#2D0000",
+          "#510000",
+          "#752013",
+          "#994333",
+          "#BF6453",
+          "#E68775",
+          "#FFAB98",
+          "#FFD0BC"
+        ]
+      },
+      "on-red": {
+        "role": "secondary",
+        "displayName": "On Red",
+        "canonical": "#F6ECDA",
+        "tonalRamp": [
+          "#110A01",
+          "#2B2416",
+          "#494132",
+          "#696051",
+          "#8A8171",
+          "#ADA493",
+          "#D2C8B6",
+          "#F7EDDB"
+        ]
+      },
+      "pharmacist-green": {
+        "role": "secondary",
+        "displayName": "Pharmacist Green",
+        "canonical": "#86C99C",
+        "tonalRamp": [
+          "#001400",
+          "#00310D",
+          "#02502A",
+          "#2E7148",
+          "#519369",
+          "#74B78A",
+          "#98DCAE",
+          "#BDFFD2"
+        ]
+      },
+      "pharmacist-green-ink": {
+        "role": "secondary",
+        "displayName": "Pharmacist Green Ink",
+        "canonical": "#1F5E39",
+        "tonalRamp": [
+          "#001400",
+          "#00300F",
+          "#0B4F2B",
+          "#32704A",
+          "#55926A",
+          "#77B68C",
+          "#9BDBAF",
+          "#C0FFD4"
+        ]
+      },
+      "watch": {
+        "role": "tertiary",
+        "displayName": "Caution Yellow",
+        "canonical": "#E8B659",
+        "tonalRamp": [
+          "#220000",
+          "#411800",
+          "#623700",
+          "#835800",
+          "#A77914",
+          "#CB9C42",
+          "#F1C169",
+          "#FFE68E"
+        ]
+      },
+      "watch-ink": {
+        "role": "tertiary",
+        "displayName": "Caution Ink",
+        "canonical": "#6B4400",
+        "tonalRamp": [
+          "#200000",
+          "#3E1A00",
+          "#5E3800",
+          "#80581E",
+          "#A47941",
+          "#C89C64",
+          "#EEC087",
+          "#FFE6AB"
+        ]
+      },
+      "watch-bg": {
+        "role": "tertiary",
+        "displayName": "Caution Ground",
+        "canonical": "#2E2210",
+        "tonalRamp": [
+          "#130900",
+          "#2F2311",
+          "#4D402D",
+          "#6D5F4B",
+          "#8F806B",
+          "#B2A38D",
+          "#D6C7B0",
+          "#FCECD5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The coin ticker on the prescription label only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Full-screen states such as the offline error."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section titles, label field values, row tickers, price, button text."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reasons, headlines, method prose."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Notes, timings, odds line, caution text; the 15px reading floor."
+      },
+      "field": {
+        "displayName": "Field caption",
+        "purpose": "Uppercase captions naming a value on the label, the label header strip, coin tags, table heads."
+      },
+      "nav-label": {
+        "displayName": "Nav label",
+        "purpose": "Bottom bar and rail labels."
+      },
+      "app-bar": {
+        "displayName": "App bar",
+        "purpose": "Screen titles in the app bar."
+      }
+    },
+    "shadows": [
+      {
+        "name": "label-lift",
+        "value": "0 8px 18px rgba(0,0,0,0.45)",
+        "purpose": "The prescription label only (Android elevation 8)."
+      }
+    ],
+    "motion": [],
+    "breakpoints": [
+      {
+        "name": "rail",
+        "value": "960px"
+      }
+    ],
+    "layout": {
+      "contentMaxWidth": "640px",
+      "wideContentMaxWidth": "1120px",
+      "pagePadding": "16px",
+      "blockGap": "16px",
+      "wideColumnGap": "32px"
+    },
+    "fontLoading": "None: system sans (Roboto on Android). Web uses the platform sans deliberately; loading Roboto on web adds a download for no gain on the Android target."
+  },
+  "components": [
+    {
+      "name": "Prescription Label",
+      "kind": "card",
+      "refersTo": "plan-label",
+      "description": "Signature component: the top buy dispensed as an ivory label with fields, one reason, the permanent odds line and a caution strip.",
+      "html": "<div class=\"ds-label\"><div class=\"ds-label-head\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M4.5 20.5q-1.45-1.45-1.45-3.55T4.5 13.4l8.9-8.9q1.45-1.45 3.55-1.45t3.55 1.45q1.45 1.45 1.45 3.55T20.5 11.6l-8.9 8.9q-1.45 1.45-3.55 1.45T4.5 20.5Z\"/></svg><span class=\"ds-field\" style=\"flex:1;color:#1C170F\">Spot buy · top pick</span><span class=\"ds-mark\"></span><span class=\"ds-meta\">until 03:00</span></div><div class=\"ds-label-body\"><div class=\"ds-label-top\"><span class=\"ds-display\">FET</span><span style=\"text-align:right\"><span class=\"ds-title\">0.07190</span><br><span class=\"ds-meta\">USDT · 24h -2.8%</span></span></div><div class=\"ds-grid\"><div><span class=\"ds-field\">Buy window</span><div class=\"ds-title\">21:00–03:00</div><div class=\"ds-meta\" style=\"color:#9E2E1C\">Opens 21:00 · weak hours now</div></div><div><span class=\"ds-field\">Hold</span><div class=\"ds-title\">2–4 h</div><div class=\"ds-meta\">then sell</div></div><div><span class=\"ds-field\">Sell by</span><div class=\"ds-title\">01:00</div><div class=\"ds-meta\">if you buy at 21:00</div></div><div><span class=\"ds-field\">Usual 2 h move</span><div class=\"ds-title\">-1.8% to +1.6%</div><div class=\"ds-meta\">normal swing, not a target</div></div></div><hr class=\"ds-hr\"><div><span class=\"ds-field\">Why</span><div class=\"ds-body\">Its momentum readings are lower than most coins'. Low readings have often bounced over the next 12 hours.</div></div><div class=\"ds-odds\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M1 21 12 2l11 19H1Zm10-3h2v-2h-2v2Zm0-4h2V9h-2v5Z\"/></svg><span class=\"ds-meta\">Not a sure rise: buy picks rose 47% of the time, about the same as any coin (47%).</span></div></div><div class=\"ds-caution\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M1 21 12 2l11 19H1Zm10-3h2v-2h-2v2Zm0-4h2V9h-2v5Z\"/></svg><span>Check the news first: “Exchange lists FET perpetuals”</span></div></div>",
+      "css": "font-family:system-ui,Roboto,sans-serif;.ds-label{font-family:system-ui,Roboto,sans-serif;background:#D8CEB7;color:#1C170F;border-radius:8px;overflow:hidden;box-shadow:0 8px 18px rgba(0,0,0,.45);max-width:380px}.ds-label-head{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #B0A58C}.ds-label-body{padding:16px;display:flex;flex-direction:column;gap:16px}.ds-label-top{display:flex;align-items:flex-end;justify-content:space-between}.ds-display{font-size:44px;line-height:48px;font-weight:800;letter-spacing:-1px}.ds-title{font-size:18px;line-height:24px;font-weight:700;font-variant-numeric:tabular-nums}.ds-body{font-size:16px;line-height:23px}.ds-meta{font-size:15px;line-height:21px;color:#5A503E;font-variant-numeric:tabular-nums}.ds-field{font-size:12px;line-height:16px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;color:#5A503E}.ds-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.ds-hr{border:0;border-top:1px solid #B0A58C;margin:0}.ds-odds{display:flex;gap:8px;color:#5A503E}.ds-mark{width:14px;height:14px;border-radius:7px;background:#1F5E39;box-sizing:border-box}.ds-caution{display:flex;align-items:center;gap:10px;padding:12px 16px;background:#6B4400;color:#F6ECDA;font-size:15px;line-height:21px}"
+    },
+    {
+      "name": "Analyze Now Button",
+      "kind": "button",
+      "refersTo": "button-analyze",
+      "description": "The one amber action: fresh calls from live spot prices.",
+      "html": "<button class=\"ds-analyze\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 20q-3.35 0-5.67-2.33T4 12t2.33-5.67T12 4q1.73 0 3.3.71T18 6.75V4h2v7h-7V9h4.2q-.8-1.4-2.19-2.2T12 6Q9.5 6 7.75 7.75T6 12t1.75 4.25T12 18q1.93 0 3.48-1.1T17.65 14h2.1q-.7 2.65-2.85 4.33T12 20Z\"/></svg><span><span class=\"ds-analyze-t\">Analyze now</span><span class=\"ds-analyze-s\">Fresh calls from live spot prices</span></span></button>",
+      "css": ".ds-analyze{font-family:system-ui,Roboto,sans-serif;display:flex;align-items:center;gap:14px;min-height:60px;border-radius:30px;padding:10px 22px;border:0;background:#E0912F;color:#1A1107;text-align:left;cursor:pointer}.ds-analyze:hover{background:#C97E22}.ds-analyze:active{background:#C97E22}.ds-analyze:focus-visible{outline:2px solid #EFE6D2;outline-offset:3px}.ds-analyze-t{display:block;font-size:18px;line-height:24px;font-weight:700}.ds-analyze-s{display:block;font-size:15px;line-height:21px}"
+    },
+    {
+      "name": "Tonal Button",
+      "kind": "button",
+      "refersTo": "button-tonal",
+      "description": "Secondary pill action (Try again) in the amber tonal container.",
+      "html": "<button class=\"ds-tonal\"><svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12 20q-3.35 0-5.67-2.33T4 12t2.33-5.67T12 4q1.73 0 3.3.71T18 6.75V4h2v7h-7V9h4.2q-.8-1.4-2.19-2.2T12 6Q9.5 6 7.75 7.75T6 12t1.75 4.25T12 18q1.93 0 3.48-1.1T17.65 14h2.1q-.7 2.65-2.85 4.33T12 20Z\"/></svg><span>Try again</span></button>",
+      "css": ".ds-tonal{font-family:system-ui,Roboto,sans-serif;display:flex;align-items:center;gap:14px;min-height:60px;border-radius:30px;padding:10px 22px;border:0;background:#3A2A12;color:#E0912F;font-size:18px;font-weight:700;cursor:pointer}.ds-tonal:hover{background:#2E2314}.ds-tonal:focus-visible{outline:2px solid #E0912F;outline-offset:3px}"
+    },
+    {
+      "name": "Filter Chips",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "News filters; selected is amber tonal with amber outline.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\">All</button><button class=\"ds-chip ds-on\">Flagged</button><button class=\"ds-chip\">Crypto</button></div>",
+      "css": ".ds-chips{display:flex;gap:8px;background:#17110A;padding:8px}.ds-chip{font-family:system-ui,Roboto,sans-serif;min-height:40px;padding:0 16px;border-radius:8px;border:1px solid #3A2E1D;background:transparent;color:#EFE6D2;font-size:15px;cursor:pointer}.ds-chip:hover{background:#221A0F}.ds-chip:focus-visible{outline:2px solid #E0912F;outline-offset:2px}.ds-chip.ds-on{background:#3A2A12;border-color:#E0912F;color:#E0912F}"
+    },
+    {
+      "name": "Coin Row",
+      "kind": "custom",
+      "refersTo": "coin-row",
+      "description": "List row with fixed furniture: mark, rank, ticker, worded right cell, chevron, then price and one plain reason.",
+      "html": "<a class=\"ds-row\" href=\"#\"><div class=\"ds-row-top\"><span class=\"ds-rmark\"></span><span class=\"ds-rank\">4</span><span class=\"ds-tick\">DOGE</span><span class=\"ds-right\">skip to 03:00</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12.6 12 8 7.4 9.4 6l6 6-6 6L8 16.6l4.6-4.6Z\"/></svg></div><div class=\"ds-ind ds-sub\">0.1612 USDT · 24h +9.4%</div><div class=\"ds-ind ds-rb\">It jumped more than most coins today. Coins that just jumped have tended to lag over the next 12 hours.</div></a>",
+      "css": ".ds-row{font-family:system-ui,Roboto,sans-serif;display:block;text-decoration:none;background:#17110A;color:#EFE6D2;padding:12px 4px;min-height:64px;border-bottom:1px solid #3A2E1D;border-radius:4px}.ds-row:hover{background:#221A0F}.ds-row:focus-visible{outline:2px solid #E0912F}.ds-row-top{display:flex;align-items:center;gap:10px;min-height:32px;color:#908168}.ds-rmark{width:14px;height:14px;border-radius:7px;background:#E0674F}.ds-rank{width:28px;font-size:15px;color:#908168;font-variant-numeric:tabular-nums}.ds-tick{flex:1;font-size:18px;font-weight:700;color:#EFE6D2}.ds-right{min-width:92px;text-align:right;font-size:15px;color:#E0674F;font-variant-numeric:tabular-nums}.ds-ind{padding-left:66px;margin-top:4px}.ds-sub{font-size:15px;line-height:21px;color:#B3A386;font-variant-numeric:tabular-nums}.ds-rb{font-size:16px;line-height:23px}"
+    },
+    {
+      "name": "State Marks",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Call state in a fixed cell: filled active, hollow expired, struck suspended; a dash means plain information.",
+      "html": "<div class=\"ds-marks\"><span class=\"ds-m ds-act\"></span>active <span class=\"ds-m ds-exp\"></span>expired <span class=\"ds-m ds-sus\"><i></i></span>suspended <span class=\"ds-dash\"></span>info</div>",
+      "css": ".ds-marks{font-family:system-ui,Roboto,sans-serif;display:flex;align-items:center;gap:8px;background:#17110A;color:#B3A386;font-size:15px;padding:12px}.ds-m{position:relative;width:14px;height:14px;border-radius:7px;border:2px solid;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center}.ds-act{background:#86C99C;border-color:#86C99C}.ds-exp{border-color:#908168}.ds-sus{border-color:#E0674F}.ds-sus i{position:absolute;width:20px;height:2px;background:#E0674F;transform:rotate(-45deg)}.ds-dash{width:12px;height:2px;background:#908168}"
+    },
+    {
+      "name": "Market-wide Strip",
+      "kind": "custom",
+      "refersTo": "market-strip",
+      "description": "Caution strip on the ground for market-wide news; links to News.",
+      "html": "<a class=\"ds-strip\" href=\"#\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M1 21 12 2l11 19H1Zm10-3h2v-2h-2v2Zm0-4h2V9h-2v5Z\"/></svg><span>Market-wide: US raises tariffs in trade dispute. Expect bigger swings.</span><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M12.6 12 8 7.4 9.4 6l6 6-6 6L8 16.6l4.6-4.6Z\"/></svg></a>",
+      "css": ".ds-strip{font-family:system-ui,Roboto,sans-serif;display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:8px;background:#2E2210;color:#E8B659;font-size:15px;line-height:21px;text-decoration:none}.ds-strip:hover,.ds-strip:active{background:#2E2314}.ds-strip:focus-visible{outline:2px solid #E8B659}.ds-strip span{flex:1}"
+    },
+    {
+      "name": "Bottom Navigation",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Material 3 bottom bar with tonal active pill under 960px; becomes a left rail at 960px and wider.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-tab ds-act\"><span class=\"ds-pill\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M4.5 20.5q-1.45-1.45-1.45-3.55T4.5 13.4l8.9-8.9q1.45-1.45 3.55-1.45t3.55 1.45q1.45 1.45 1.45 3.55T20.5 11.6l-8.9 8.9q-1.45 1.45-3.55 1.45T4.5 20.5Z\"/></svg></span>Calls</a><a class=\"ds-tab\"><span class=\"ds-pill\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M4 21q-.8 0-1.4-.6T2 19V3l1.67 1.67L5.33 3 7 4.67 8.67 3l1.66 1.67L12 3l1.67 1.67L15.33 3 17 4.67 18.67 3l1.66 1.67L22 3v16q0 .8-.6 1.4T20 21H4Zm0-2h7v-6H4v6Zm9 0h7v-2h-7v2Zm0-4h7v-2h-7v2ZM4 11h16V8H4v3Z\"/></svg></span>News<b>1</b></a><a class=\"ds-tab\"><span class=\"ds-pill\"><svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"currentColor\"><path d=\"M11 17h2v-6h-2v6Zm1-8q.43 0 .71-.29T13 8t-.29-.71T12 7t-.71.29T11 8t.29.71T12 9Zm0 13q-2.08 0-3.9-.79t-3.18-2.14-2.14-3.18T2 12t.79-3.9 2.14-3.18T8.1 2.79 12 2t3.9.79 3.18 2.14 2.14 3.18T22 12t-.79 3.9-2.14 3.18-3.18 2.14T12 22Z\"/></svg></span>How it works</a></nav>",
+      "css": ".ds-nav{font-family:system-ui,Roboto,sans-serif;display:flex;height:80px;padding-top:10px;box-sizing:border-box;background:#221A0F;border-top:1px solid #3A2E1D}.ds-tab{position:relative;flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;color:#B3A386;font-size:12px;font-weight:600;cursor:pointer}.ds-tab:hover .ds-pill{background:#2E2314}.ds-tab:focus-visible{outline:2px solid #E0912F}.ds-pill{padding:4px 20px;border-radius:16px;display:flex}.ds-tab.ds-act{color:#E0912F}.ds-tab.ds-act .ds-pill{background:#3A2A12}.ds-tab b{position:absolute;top:-2px;left:55%;min-width:18px;height:18px;border-radius:9px;background:#A8321F;color:#F6ECDA;font-size:11px;display:flex;align-items:center;justify-content:center}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Night Pharmacy Label",
+    "overview": "\n**Creative North Star: \"The Night Pharmacy Label\"**\n\nEach buy call is dispensed like a prescription label: a slab of dimmed ivory label stock, inked near-black, laid on an amber-bottle dark ground. The label says what to buy, when the buy window opens, how long to hold, when to sell by, the usual move, one plain-language reason, the honest odds, and any warning in a red strip across its foot. Everything around the label (the other buys, the avoid list, news, method) sits directly on the bottle ground, divided by hairline rules rather than boxed. The system refuses the exchange-app grid of green and red ticker rows.\n\nIt is built for one trader reading an Android phone at night, deciding in under a minute. Density is roomy: body text 16px, the smallest reading text 15px, rows at least 48 to 64px tall, one amber action per screen. Numbers are always tabular. Call state is a small mark in a fixed cell, never a coloured row background. Material 3 furniture (tonal navigation pill, navigation rail on wide screens, pill-shaped primary button) keeps it native to Android; the label keeps it its own.\n\nEvidence note: all verification so far is from the web build of the same Expo code. Android has not been rendered on a device or emulator.",
+    "keyCharacteristics": [
+      "One ivory label per screen at most, on an amber-bottle ground.",
+      "Hairline rules divide; no boxes inside boxes.",
+      "State as a mark in a fixed cell: filled active, hollow expired, struck suspended.",
+      "Tabular figures for every number.",
+      "Honest odds printed on every label, permanently.",
+      "One amber pill action (Analyze now)."
+    ],
+    "rules": [
+      {
+        "name": "The Meaning-Only Colour Rule",
+        "body": "Red, green and caution yellow mean call state or risk, nothing else, and never alone: every coloured signal is paired with a word (\"skip to\", \"hold\", \"Suspended\", \"News\") or a mark shape.",
+        "section": "colors"
+      },
+      {
+        "name": "The Ink-On-Paper Rule",
+        "body": "On the label, use the ink family (ink, ink-sub, rx-red-ink, pharmacist-green-ink); on the ground, use the light family. Never put a ground-side colour on label stock.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Amber Rule",
+        "body": "Amber fill belongs to the Analyze now button. Elsewhere amber appears only as text, outline or a tonal container.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Rule",
+        "body": "Every number (price, percent, time, rank, hours) renders with tabular figures so columns and re-renders do not jitter.",
+        "section": "typography"
+      },
+      {
+        "name": "The Caption Rule",
+        "body": "The uppercase field style captions a value. It never floats above a section title as decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Paper Rule",
+        "body": "Only the label is paper and only paper casts a shadow. Rows, strips and chips stay flat on the ground.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do lead a calls screen with one prescription label, then the Analyze now pill directly below it.",
+      "Do print the odds line on every buy and avoid label, in plain words against the base rate.",
+      "Do show state as a mark in a fixed cell: filled active, hollow expired, struck suspended, and a dash for plain information.",
+      "Do use tabular figures for every number and 15px as the smallest reading size.",
+      "Do write reasons in plain language on labels and rows; keep indicator values one tap down on the coin page.",
+      "Do divide lists with hairline rules on the bottle ground.",
+      "Do switch the bottom bar to a navigation rail and split Calls into two columns at 960px wide."
+    ],
+    "donts": [
+      "Don't build exchange-style ticker grids with green/red row backgrounds; colour goes on marks and words only.",
+      "Don't put boxes inside boxes: the label is the only card, and strips run flush to its edges.",
+      "Don't use a hollow circle for anything but an expired call.",
+      "Don't set text dimmer than text-faint on the ground or ink-sub on label stock.",
+      "Don't use amber as a fill for anything other than the Analyze now button.",
+      "Don't word any call as a short or sell-short; avoid means don't buy or take profit.",
+      "Don't give anything but the label a shadow."
+    ]
+  }
+}
